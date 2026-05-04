@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/hanehlda-root--lessons/static/css/main.14b81d6f.css",
+    "main.js": "/hanehlda-root--lessons/static/js/main.8beb076e.js",
+    "static/js/453.db0637b1.chunk.js": "/hanehlda-root--lessons/static/js/453.db0637b1.chunk.js",
+    "index.html": "/hanehlda-root--lessons/index.html",
+    "main.14b81d6f.css.map": "/hanehlda-root--lessons/static/css/main.14b81d6f.css.map",
+    "main.8beb076e.js.map": "/hanehlda-root--lessons/static/js/main.8beb076e.js.map",
+    "453.db0637b1.chunk.js.map": "/hanehlda-root--lessons/static/js/453.db0637b1.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.14b81d6f.css",
+    "static/js/main.8beb076e.js"
+  ]
+}
